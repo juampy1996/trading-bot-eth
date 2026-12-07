@@ -1,6 +1,6 @@
 {
-    "posicion_abierta": false,
-    "precio_entrada": 1394.84,
-    "stop_loss": 1329.0810714285712,
-    "capital_simulado": 89.49044621605996
+    "posicion_abierta": true,
+    "precio_entrada": 1453.61,
+    "stop_loss": 1424.84,
+    "capital_simulado": 89.35621054673588
 }
